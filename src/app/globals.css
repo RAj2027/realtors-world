@@ -1,4 +1,7 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+@import '../styles/tokens.css';
+@import '../styles/themes/light.css';
+@import '../styles/themes/dark.css';
 
 :root {
   --background: #ffffff;

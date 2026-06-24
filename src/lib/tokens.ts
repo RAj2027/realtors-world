@@ -1,0 +1,76 @@
+export const tokens = {
+  typography: {
+    fontFamily: {
+      heading: 'var(--font-heading)',
+      body: 'var(--font-body)',
+    },
+    fontSize: {
+      xs: 'var(--text-xs)',
+      sm: 'var(--text-sm)',
+      base: 'var(--text-base)',
+      lg: 'var(--text-lg)',
+      xl: 'var(--text-xl)',
+      '2xl': 'var(--text-2xl)',
+      '3xl': 'var(--text-3xl)',
+      '4xl': 'var(--text-4xl)',
+      '5xl': 'var(--text-5xl)',
+    },
+    fontWeight: {
+      light: 'var(--font-light)',
+      normal: 'var(--font-normal)',
+      medium: 'var(--font-medium)',
+      semibold: 'var(--font-semibold)',
+      bold: 'var(--font-bold)',
+    },
+  },
+  spacing: {
+    xs: 'var(--space-xs)',
+    sm: 'var(--space-sm)',
+    md: 'var(--space-md)',
+    lg: 'var(--space-lg)',
+    xl: 'var(--space-xl)',
+    '2xl': 'var(--space-2xl)',
+    '3xl': 'var(--space-3xl)',
+  },
+  radius: {
+    sm: 'var(--radius-sm)',
+    md: 'var(--radius-md)',
+    lg: 'var(--radius-lg)',
+    full: 'var(--radius-full)',
+  },
+  shadows: {
+    sm: 'var(--shadow-sm)',
+    md: 'var(--shadow-md)',
+    lg: 'var(--shadow-lg)',
+    xl: 'var(--shadow-xl)',
+  },
+  animation: {
+    duration: {
+      fast: 'var(--animate-duration-fast)',
+      normal: 'var(--animate-duration-normal)',
+      slow: 'var(--animate-duration-slow)',
+    },
+    easing: {
+      inOut: 'var(--animate-ease-in-out)',
+      out: 'var(--animate-ease-out)',
+      in: 'var(--animate-ease-in)',
+    },
+  },
+  zIndex: {
+    hide: 'var(--z-hide)',
+    base: 'var(--z-base)',
+    dropdown: 'var(--z-dropdown)',
+    sticky: 'var(--z-sticky)',
+    overlay: 'var(--z-overlay)',
+    modal: 'var(--z-modal)',
+    popover: 'var(--z-popover)',
+    toast: 'var(--z-toast)',
+  },
+  container: {
+    sm: 'var(--container-sm)',
+    md: 'var(--container-md)',
+    lg: 'var(--container-lg)',
+    xl: 'var(--container-xl)',
+    '2xl': 'var(--container-2xl)',
+  },
+};
