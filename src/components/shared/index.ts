@@ -1,4 +1,5 @@
 export * from './PropertyCard';
+export * from './FeaturedPropertyCard';
 export * from './SearchBar';
 export * from './ImageWrapper';
 export * from './CarouselWrapper';
