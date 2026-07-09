@@ -23,7 +23,6 @@ export * from './Grid';
 export * from './Flex';
 export * from './Stack';
 export * from './Spacer';
-export * from './NavbarShell';
 export * from './FooterShell';
 export * from './PageContainer';
 export * from './ContentWrapper';

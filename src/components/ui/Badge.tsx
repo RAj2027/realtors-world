@@ -19,16 +19,16 @@ export const Badge = React.forwardRef<HTMLDivElement, BadgeProps>(
         className={cn(
           'inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2',
           {
-            'border-transparent bg-[hsl(var(--color-primary))] text-primary-foreground':
+            'border-transparent bg-primary text-primary-foreground':
               variant === 'default',
-            'border-transparent bg-[hsl(var(--color-secondary))] text-secondary-foreground':
+            'border-transparent bg-secondary text-secondary-foreground':
               variant === 'secondary',
             'text-foreground': variant === 'outline',
-            'border-transparent bg-[hsl(var(--color-success))] text-success-foreground':
+            'border-transparent bg-success text-success-foreground':
               variant === 'success',
-            'border-transparent bg-[hsl(var(--color-warning))] text-warning-foreground':
+            'border-transparent bg-warning text-warning-foreground':
               variant === 'warning',
-            'border-transparent bg-[hsl(var(--color-error))] text-error-foreground':
+            'border-transparent bg-error text-error-foreground':
               variant === 'error',
           },
           className

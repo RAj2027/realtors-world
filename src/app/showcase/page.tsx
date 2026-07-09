@@ -81,17 +81,17 @@ export default function ShowcasePage() {
               {[
                 {
                   name: 'Primary',
-                  bg: 'bg-[hsl(var(--color-primary))]',
+                  bg: 'bg-primary',
                   text: 'text-primary-foreground',
                 },
                 {
                   name: 'Secondary',
-                  bg: 'bg-[hsl(var(--color-secondary))]',
+                  bg: 'bg-secondary',
                   text: 'text-secondary-foreground',
                 },
                 {
                   name: 'Accent',
-                  bg: 'bg-[hsl(var(--color-accent))]',
+                  bg: 'bg-accent',
                   text: 'text-accent-foreground',
                 },
                 {
@@ -113,17 +113,17 @@ export default function ShowcasePage() {
                 },
                 {
                   name: 'Success',
-                  bg: 'bg-[hsl(var(--color-success))]',
+                  bg: 'bg-success',
                   text: 'text-success-foreground',
                 },
                 {
                   name: 'Warning',
-                  bg: 'bg-[hsl(var(--color-warning))]',
+                  bg: 'bg-warning',
                   text: 'text-warning-foreground',
                 },
                 {
                   name: 'Error',
-                  bg: 'bg-[hsl(var(--color-error))]',
+                  bg: 'bg-error',
                   text: 'text-error-foreground',
                 },
               ].map((c) => (

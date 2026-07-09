@@ -31,9 +31,9 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         className={cn(
           'inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50 disabled:pointer-events-none ring-offset-background',
           {
-            'bg-[hsl(var(--color-primary))] text-primary-foreground hover:bg-[hsl(var(--color-primary))]/90':
+            'bg-primary text-primary-foreground hover:bg-primary/90':
               variant === 'primary',
-            'bg-[hsl(var(--color-secondary))] text-secondary-foreground hover:bg-[hsl(var(--color-secondary))]/80':
+            'bg-secondary text-secondary-foreground hover:bg-secondary/80':
               variant === 'secondary',
             'border border-input hover:bg-accent hover:text-accent-foreground':
               variant === 'outline',

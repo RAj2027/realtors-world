@@ -1,0 +1,11 @@
+export { Navbar } from './Navbar/Navbar';
+export { Hero } from './Hero';
+export { FeaturedProperties } from './FeaturedProperties/FeaturedProperties';
+export { Residential } from './Residential/Residential';
+export { Commercial } from './Commercial/Commercial';
+export { SearchCTA } from './SearchCTA/SearchCTA';
+export { WhyChooseUs } from './WhyChooseUs/WhyChooseUs';
+export { TestimonialsIntro } from './TestimonialsIntro/TestimonialsIntro';
+export { TestimonialsGallery } from './TestimonialsGallery/TestimonialsGallery';
+export { ContactCTA } from './ContactCTA/ContactCTA';
+export { Footer } from './Footer/Footer';
