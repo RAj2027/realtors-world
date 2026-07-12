@@ -1,0 +1,1 @@
+export { PropertyCategories } from './PropertyCategories';
