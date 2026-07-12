@@ -1,0 +1,336 @@
+/* ==========================================================================
+   Property Categories Section — Vanilla CSS
+   Replicates the Services section layout from findrealestate.com
+   Reference uses 10px base; converted to 16px base for this project.
+   ========================================================================== */
+
+/* ── Root ───────────────────────────────────────────────────────────────── */
+.property-categories-root {
+  padding: 3.75rem 0; /* 60px */
+  color: #fff;
+  background: rgb(10, 10, 10);
+}
+
+@media (min-width: 768px) {
+  .property-categories-root {
+    padding: 9.375rem 0; /* 150px */
+  }
+}
+
+/* ── Header Grid ────────────────────────────────────────────────────────── */
+.categories-header-grid {
+  display: grid;
+  margin: 0 0 3.75rem; /* 60px */
+}
+
+@media (min-width: 768px) {
+  .categories-header-grid {
+    grid-template-columns: auto 61rem; /* 976px */
+    margin: 0 0 6.25rem; /* 100px */
+  }
+}
+
+/* Caption column — hidden on mobile */
+.categories-header-caption-col {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .categories-header-caption-col {
+    display: block;
+  }
+}
+
+.categories-header-caption {
+  font-weight: 600;
+  font-size: 1.25rem; /* 20px */
+  line-height: 140%;
+  color: #fff;
+}
+
+/* Title */
+.categories-header-title {
+  font-weight: 500;
+  font-size: 2.75rem; /* 44px */
+  line-height: 105%;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .categories-header-title {
+    font-size: 4.5rem; /* 72px */
+    letter-spacing: -0.03em;
+  }
+}
+
+.categories-header-title .em {
+  color: #b3b3b3;
+}
+
+/* ── Items Container ────────────────────────────────────────────────────── */
+.categories-items {
+  counter-reset: item-num;
+  border-bottom: 1px solid #383a3a;
+}
+
+/* ── Single Item Row ────────────────────────────────────────────────────── */
+.category-item-row {
+  display: block;
+  position: relative;
+  height: 25rem; /* 400px */
+  overflow: hidden;
+  background: none;
+  color: inherit;
+  width: 100%;
+  border: none;
+  border-top: 1px solid #383a3a;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Inner grid layout */
+.category-item-inner {
+  display: grid;
+  align-items: center; /* Vertically center the content within each row */
+  height: 100%;
+  padding-top: 3.75rem; /* 60px */
+  padding-bottom: 3.75rem; /* 60px - equal top and bottom spacing */
+}
+
+@media (min-width: 768px) {
+  .category-item-inner {
+    grid-template-columns: 2.875rem 25rem 1fr; /* 46px circle / 400px description / remaining space */
+    column-gap: 3.75rem; /* 60px gap */
+  }
+}
+
+/* ── Background Image ───────────────────────────────────────────────────── */
+.category-item-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.3;
+  background: #1a1c1c;
+}
+
+.category-item-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Desktop-only hover transitions (pointer:fine = mouse, not touch) */
+@media (pointer: fine) {
+  .category-item-bg {
+    transform: scale(1.05);
+    opacity: 0;
+    clip-path: inset(100% 0 0 0);
+    transition:
+      opacity 0.4s,
+      transform 4s cubic-bezier(0.5, 1, 0.89, 1),
+      clip-path 1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .category-item-row:hover .category-item-bg {
+    transform: scale(1);
+    opacity: 0.4;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* ── Item Number (circled counter) ──────────────────────────────────────── */
+.category-item-num {
+  position: relative;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem; /* 36px */
+  height: 2.25rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-weight: 500;
+  font-size: 0.875rem; /* 14px */
+  line-height: 140%;
+}
+
+@media (min-width: 768px) {
+  .category-item-num {
+    width: 2.875rem; /* 46px */
+    height: 2.875rem;
+    font-size: 1rem; /* 16px */
+  }
+}
+
+.category-item-num::before {
+  content: counter(item-num);
+  counter-increment: item-num;
+}
+
+/* ── Item Description Text ──────────────────────────────────────────────── */
+.category-item-desc {
+  position: relative;
+  font-weight: 500;
+  font-size: 1rem; /* 16px */
+  line-height: 150%;
+  text-align: left;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .category-item-desc {
+    max-width: 25rem; /* 400px */
+    font-size: 1.5rem; /* 24px */
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+}
+
+/* ── Item CTA (large category name + arrow) ─────────────────────────────── */
+.category-item-cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: center; /* Centered correctly within the row */
+  font-size: clamp(
+    3rem,
+    11vw,
+    4.5rem
+  ); /* Proportional scaling on mobile to fit viewport */
+  line-height: 95%;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .category-item-cta {
+    align-self: center;
+    font-size: clamp(
+      5.5rem,
+      8vw,
+      12rem
+    ); /* Proportional scaling on desktop to avoid overflow */
+    letter-spacing: -0.05em;
+  }
+}
+
+/* CTA text span — underline animation */
+.category-item-cta span {
+  position: relative;
+  display: inline-block;
+}
+
+@media (pointer: fine) {
+  .category-item-cta span::after {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 0.085em;
+    right: 0;
+    bottom: -0.05em; /* Positioned slightly below baseline to not overlap letters */
+    border-top: 0.0333em solid;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .category-item-row:hover .category-item-cta span::after {
+    transform: scaleX(1);
+  }
+}
+
+/* CTA arrow SVG */
+.category-item-cta svg {
+  position: relative;
+  top: 0.05em;
+  height: 1em;
+  width: 1em;
+}
+
+@media (pointer: fine) {
+  .category-item-cta svg {
+    opacity: 0;
+    transform: translateX(-10%);
+    transition:
+      opacity 0.4s,
+      transform 0.8s;
+  }
+
+  .category-item-row:hover .category-item-cta svg {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ── Bottom Brief ───────────────────────────────────────────────────────── */
+.categories-bottom-brief {
+  margin: 3.75rem 0 0; /* 60px */
+  font-weight: 500;
+  font-size: 1.375rem; /* 22px */
+  line-height: 130%;
+}
+
+@media (min-width: 768px) {
+  .categories-bottom-brief {
+    max-width: 48.5rem; /* 776px */
+    font-size: 2.75rem; /* 44px */
+    line-height: 115%;
+    letter-spacing: -0.02em;
+  }
+}
+
+.categories-bottom-brief .em {
+  color: hsla(0, 0%, 100%, 0.4);
+}
+
+/* ── Bottom CTA Action ──────────────────────────────────────────────────── */
+.categories-bottom-action {
+  margin: 2.5rem 0 0; /* 40px */
+}
+
+/* ── Search CTA Button (replicates round secondary inversed style) ──────── */
+.categories-cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem; /* 10px */
+  padding: 0.875rem 1.875rem; /* 14px 30px */
+  border: 1px solid hsla(0, 0%, 100%, 0.3);
+  border-radius: 9999px;
+  background: transparent;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1rem; /* 16px */
+  line-height: 1.5;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+}
+
+.categories-cta-button:hover {
+  background: hsla(0, 0%, 100%, 0.08);
+  border-color: hsla(0, 0%, 100%, 0.5);
+}
+
+@media (min-width: 768px) {
+  .categories-cta-button {
+    font-size: 1.125rem; /* 18px */
+    padding: 1rem 2.25rem; /* 16px 36px */
+  }
+}
+
+.categories-cta-button svg {
+  width: 1.25rem; /* 20px */
+  height: 1.25rem;
+  transition: transform 0.3s;
+}
+
+.categories-cta-button:hover svg {
+  transform: translateX(4px);
+}

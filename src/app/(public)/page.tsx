@@ -3,9 +3,7 @@ import {
   Navbar,
   Hero,
   FeaturedProperties,
-  Residential,
-  Commercial,
-  SearchCTA,
+  PropertyCategories,
   WhyChooseUs,
   TestimonialsIntro,
   TestimonialsGallery,
@@ -19,9 +17,7 @@ export default function HomePage() {
       <Navbar />
       <Hero />
       <FeaturedProperties />
-      <Residential />
-      <Commercial />
-      <SearchCTA />
+      <PropertyCategories />
       <WhyChooseUs />
       <TestimonialsIntro />
       <TestimonialsGallery />
