@@ -1,6 +1,7 @@
 import { Container } from '@/components/ui/Container';
 import { Caption } from '@/components/ui/Caption';
 import { Heading } from '@/components/ui/Heading';
+import { TextAnimate } from '@/registry/magicui/text-animate';
 
 interface CategoryHeaderProps {
   caption: string;
@@ -36,11 +37,27 @@ export function CategoryHeader({
             <Heading
               as="h2"
               size="h1"
-              className="categories-header-title font-medium"
+              className="categories-header-title font-medium flex flex-col"
             >
-              {title}
-              <br />
-              <span className="em font-medium">{titleEmphasis}</span>
+              <TextAnimate
+                animation="blurInUp"
+                by="character"
+                once
+                as="span"
+                className="inline-block"
+              >
+                {title}
+              </TextAnimate>
+              <TextAnimate
+                animation="blurInUp"
+                by="character"
+                once
+                as="span"
+                delay={0.4}
+                className="inline-block em font-medium"
+              >
+                {titleEmphasis}
+              </TextAnimate>
             </Heading>
           </div>
         </div>

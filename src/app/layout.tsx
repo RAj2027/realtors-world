@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import { ThemeProvider } from '@/providers/ThemeProvider';
 import { QueryProvider } from '@/providers/QueryProvider';
+import { LenisProvider } from '@/providers/LenisProvider';
+import { GlobalSmoothCursor } from '@/components/shared/GlobalSmoothCursor';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -41,7 +43,12 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider defaultTheme="system" enableSystem>
-          <QueryProvider>{children}</QueryProvider>
+          <QueryProvider>
+            <LenisProvider>
+              <GlobalSmoothCursor />
+              {children}
+            </LenisProvider>
+          </QueryProvider>
         </ThemeProvider>
       </body>
     </html>

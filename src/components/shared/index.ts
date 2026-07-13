@@ -8,3 +8,4 @@ export * from './StatCard';
 export * from './FeatureCard';
 export * from './SocialIcons';
 export * from './CTAButtonGroup';
+export * from './GlobalSmoothCursor';
