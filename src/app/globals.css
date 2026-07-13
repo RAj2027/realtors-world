@@ -34,3 +34,25 @@ body {
   color: var(--color-foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ──────────────────────────────────────────────────────────────────────────
+   Global Cursor Overrides (Magic UI Smooth Cursor Compatibility)
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* When smooth cursor is active, hide default browser pointers for all elements */
+.smooth-cursor-enabled,
+.smooth-cursor-enabled * {
+  cursor: none !important;
+}
+
+/* Restore native I-beam cursor inside text entries for typing usability */
+.smooth-cursor-enabled input[type='text'],
+.smooth-cursor-enabled input[type='email'],
+.smooth-cursor-enabled input[type='password'],
+.smooth-cursor-enabled input[type='search'],
+.smooth-cursor-enabled input[type='tel'],
+.smooth-cursor-enabled input[type='url'],
+.smooth-cursor-enabled input[type='number'],
+.smooth-cursor-enabled textarea {
+  cursor: text !important;
+}

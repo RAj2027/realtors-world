@@ -17,7 +17,7 @@ import { BottomSearchCTA } from './components/BottomSearchCTA';
 export function PropertyCategories() {
   return (
     <section
-      className="property-categories-root"
+      className="property-categories-root dark"
       data-section="property-categories"
       aria-label="Property Categories"
     >
