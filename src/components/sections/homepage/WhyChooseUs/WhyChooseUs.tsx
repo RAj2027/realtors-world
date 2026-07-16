@@ -30,7 +30,7 @@ export function WhyChooseUs() {
       </div>
 
       {/* ── Card stack area with progress indicator ── */}
-      <div className="relative mx-auto flex w-full max-w-screen-xl items-start justify-center px-4 pb-[50vh] sm:px-6 lg:px-8">
+      <div className="relative mx-auto flex w-full max-w-screen-xl items-start justify-center px-4 pb-[5vh] sm:px-6 lg:px-8">
         {/* Left progress indicator — hidden on mobile */}
         <div className="sticky top-0 hidden h-screen items-center lg:flex">
           <ProgressIndicator

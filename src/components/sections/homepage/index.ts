@@ -5,5 +5,6 @@ export { PropertyCategories } from './PropertyCategories';
 export { WhyChooseUs } from './WhyChooseUs/WhyChooseUs';
 export { TestimonialsIntro } from './TestimonialsIntro/TestimonialsIntro';
 export { TestimonialsGallery } from './TestimonialsGallery/TestimonialsGallery';
+export { Testimonials } from './Testimonials';
 export { ContactCTA } from './ContactCTA/ContactCTA';
 export { Footer } from './Footer/Footer';

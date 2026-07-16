@@ -5,8 +5,7 @@ import {
   FeaturedProperties,
   PropertyCategories,
   WhyChooseUs,
-  TestimonialsIntro,
-  TestimonialsGallery,
+  Testimonials,
   ContactCTA,
   Footer,
 } from '@/components/sections/homepage';
@@ -19,8 +18,7 @@ export default function HomePage() {
       <FeaturedProperties />
       <PropertyCategories />
       <WhyChooseUs />
-      <TestimonialsIntro />
-      <TestimonialsGallery />
+      <Testimonials />
       <ContactCTA />
       <Footer />
     </PageContainer>
