@@ -27,3 +27,4 @@ export * from './FooterShell';
 export * from './PageContainer';
 export * from './ContentWrapper';
 export * from './SectionWrapper';
+export * from './marquee-01-utils/marquee';
